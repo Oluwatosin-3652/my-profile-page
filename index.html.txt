@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile Page</title>
+</head>
+
+<body>
+
+    <h1>My Name Is Oluwatosin Funmilayo. </h1>
+    <p>I am learning web development.</p>
+
+
+
+
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile Page</title>
+</head>
+
+<body>
+
+    <h1>Oluwatomisin Funmilayo</h1>
+
+    <h2>About Me</h2>
+    <p>I am a beginner web developer learning HTML.</p>
+
+    <h2>My Skills</h2>
+    <ul>
+        <li>HTML (learning)</li>
+        <li>Typing</li>
+        <li>Communication</li>
+    </ul>
+
+    <h2>My Hobbies</h2>
+    <ol>
+        <li>Watching movies</li>
+        <li>Listening to music</li>
+        <li>Learning tech</li>
+    </ol>
+
+    <h2>Contact Me</h2>
+    <p>Email: oluwatosinkupolusi@gmail.com</p>
+
+</body>
+</html>
